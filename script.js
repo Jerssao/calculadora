@@ -79,15 +79,19 @@ function itemState() {
     }
   };
 }
-function abrirPagamento() {
+function abrirPagamento(){
+
     fetch("pagamento.php")
-        .then(res => res.text())
-        .then(html => {
-            document.getElementById("modal").innerHTML = html;
-        });
-}
-function abrirPagamento() {
-    document.getElementById("popupPagamento").style.display = "flex";
+    .then(r=>r.text())
+    .then(html=>{
+
+        const overlay=document.getElementById("overlay");
+
+        overlay.innerHTML=html;
+        overlay.style.display="flex";
+
+    });
+
 }
 
 function fecharPagamento() {
@@ -99,4 +103,9 @@ function pagar() {
 
     // Aqui você pode chamar o cálculo
     alert("Pagamento aprovado! Resultado liberado.");
+}
+
+function adicionar(valor) {
+    const visor = document.getElementById("visor");
+    visor.value += valor;
 }

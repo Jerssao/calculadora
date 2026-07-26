@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="styles.php">
+<link rel="stylesheet" href="styles.css">
 <script src="script.js"></script>
 <ul class="theme-picker">
     <li data-theme="barney" class="barney"></li>
@@ -10,34 +10,42 @@
     <li data-theme="candy" class="candy"></li>
 </ul>
 
-<form class="form" action="pagamento.php" method="post">
-    <h1>Calculadora Pai</h1>
-    <p></p>
-    <div class="input-wrapper">
-        <button class="boton-elegante">1</button>
-        <button class="boton-elegante">2</button>
-        <button class="boton-elegante">3</button>
-        <button class="boton-elegante">/</button>
-        <button class="boton-elegante">4</button>
-        <button class="boton-elegante">5</button>
-        <button class="boton-elegante">6</button>
-        <button class="boton-elegante">*</button>
-        <button class="boton-elegante">7</button>
-        <button class="boton-elegante">8</button>
-        <button class="boton-elegante">9</button>
-        <button class="boton-elegante">-</button>
-        <button class="boton-elegante">0</button>
-        <button class="boton-elegante">.</button>
-        <button class="boton-elegante">+</button>
-        <button class="boton-elegante" type="submit" onclick="abrirPagamento()">=</button>
+<body>
+    <form class="form" action="pagamento.php" method="post">
+        <h1>Calculadora hehe</h1>
+        <div class="display">
+            <input type="text" id="visor" readonly>
+        </div>
+        <div class="calculadora">
+            <button class="boton-elegante" type="button" onclick="adicionar('1')">1</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('2')">2</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('3')">3</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('/')">/</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('4')">4</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('5')">5</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('6')">6</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('*')">*</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('7')">7</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('8')">8</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('9')">9</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('-')">-</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('0')">0</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('.')">.</button>
+            <button class="boton-elegante" type="button" onclick="adicionar('+')">+</button>
+            <button class="boton-elegante" type="button" onclick="abrirPagamento()">
+                =
+            </button>
 
-        <div id="modal"></div>
-    </div>
+            <div class="button-wrapper">
+                <button type="submit">
+                    Sign In
+                    <i class="bx bx-right-arrow-alt"></i>
+                </button>
+            </div>
+    </form>
 
-    <div class="button-wrapper">
-        <button type="submit">
-            Sign In
-            <i class="bx bx-right-arrow-alt"></i>
-        </button>
+    <div id="modal"></div>
     </div>
-</form>
+    <div id="overlay"></div>
+
+</body>
