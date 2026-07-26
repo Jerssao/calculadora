@@ -1,4 +1,5 @@
 <link rel="stylesheet" href="styles.php">
+<script src="script.js"></script>
 <ul class="theme-picker">
     <li data-theme="barney" class="barney"></li>
     <li data-theme="firewatch" class="firewatch"></li>
@@ -9,7 +10,7 @@
     <li data-theme="candy" class="candy"></li>
 </ul>
 
-<form class="form">
+<form class="form" action="pagamento.php" method="post">
     <h1>Calculadora Pai</h1>
     <p></p>
     <div class="input-wrapper">
@@ -27,9 +28,10 @@
         <button class="boton-elegante">-</button>
         <button class="boton-elegante">0</button>
         <button class="boton-elegante">.</button>
-        <button class="boton-elegante">+</button>   
-        <button class="boton-elegante">=</button>
-        <i class="bx bxs-user-circle"></i>
+        <button class="boton-elegante">+</button>
+        <button class="boton-elegante" type="submit" onclick="abrirPagamento()">=</button>
+
+        <div id="modal"></div>
     </div>
 
     <div class="button-wrapper">
