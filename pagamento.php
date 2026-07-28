@@ -1,5 +1,7 @@
 <section class="add-card page">
+
     <form class="formPop">
+            <h2>Tem que pagar jogador</h2>
         <label for="name" class="label">
             <span class="title">Nome completo</span>
             <input
